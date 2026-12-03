@@ -12,3 +12,4 @@ This is a university group project for **Calculus 1** focusing on implementing t
 1. Install the required libraries:
    ```bash
    pip install numpy opencv-python
+## Delta-Approximation (DAP) algorithm adaptation: https://github.com/ThanhBinhTran/autonomousRobot
