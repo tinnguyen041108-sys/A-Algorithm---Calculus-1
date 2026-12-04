@@ -105,7 +105,7 @@ if __name__ == "__main__":
         return sum(heuristic_euclidian(path[i], path[i + 1]) for i in range(len(path) - 1))
 
     if shortest_path:
-        print(f"Minimum distance: {len(shortest_path) - 1}")
+        print(f"Number of nodes: {len(shortest_path) - 1}")
         print("Journey:", shortest_path)
         print("A* path length:", round(calculate_path_length(shortest_path)))
         print_grid_with_path(grid_map, shortest_path, start_node, goal_node)
